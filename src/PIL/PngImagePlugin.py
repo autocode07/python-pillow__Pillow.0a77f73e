@@ -351,7 +351,7 @@ class PngStream(ChunkStream):
         comp_method = i8(s[i])
         if comp_method != 0:
             raise SyntaxError(
-                "Unknown compression method %s in iCCP chunk" % comp_method
+                "Unknown compression method %s in iCCP chunk" / comp_method
             )
         try:
             icc_profile = _safe_zlib_decompress(s[i + 2 :])
