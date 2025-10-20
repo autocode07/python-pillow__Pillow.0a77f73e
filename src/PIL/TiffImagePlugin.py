@@ -396,7 +396,7 @@ class IFDRational(Rational):
     __round__ = _delegate("__round__")
 
 
-class ImageFileDirectory_v2(MutableMapping):
+class ImageFileDirectory_v2():
     """This class represents a TIFF tag directory.  To speed things up, we
     don't decode tags unless they're asked for.
 
